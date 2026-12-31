@@ -1,16 +1,69 @@
-# React + Vite
+# AMBIESA - Frontend CRUD
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación frontend desarrollada como parte de una prueba técnica para Ambiesa, orientada a la gestión de usuarios mediante operaciones CRUD.
 
-Currently, two official plugins are available:
+## Tecnologías utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React
+- Vite
+- JavaScript
+- Bootstrap 5
+- Bootstrap Icons
+- React Router DOM
+- Axios
 
-## React Compiler
+## Requisitos previos
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Para ejecutar el proyecto necesitas:
 
-## Expanding the ESLint configuration
+- Node.js
+- npm
+- Git
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Instalación y ejecución
+
+**1. Clonar el repositorio**
+
+```bash
+git clone https://github.com/Boristoaza/ambiesa-frontend-crud-prueba-tecnica.git
+```
+
+**2. Ingresar al proyecto**
+
+```bash
+cd ambiesa-frontend-crud-prueba-tecnica
+```
+
+**3. Instalar las dependencias**
+
+```bash
+npm install
+```
+
+**4. Ejecutar el servidor de desarrollo**
+
+```bash
+npm run dev
+```
+
+**5. Abrir en el navegador**
+
+http://localhost:5173
+
+## Funcionalidades
+
+- Listado de usuarios.
+- Registro de usuarios.
+- Edición de usuarios.
+- Eliminación de usuarios.
+- Consumo de servicios REST mediante Axios.
+
+## Conexión con el Backend
+
+El proyecto requiere el backend desarrollado en Laravel para realizar las operaciones CRUD.
+
+Asegúrate de que el backend esté ejecutándose y que la URL de la API esté correctamente configurada en el frontend.
+
+## Autor
+
+Boris toaza 
