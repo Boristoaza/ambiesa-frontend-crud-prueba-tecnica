@@ -1,0 +1,136 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Ambiesa</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body, #root {
+            width: 100%;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #eef3ff, #f8faff, #e8f0ff);
+            color: #24324b;
+            overflow-x: hidden;
+        }
+
+        #root {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            isolation: isolate;
+        }
+
+        /* Burbujas blancas */
+        body::before,
+        body::after {
+            content: "";
+            position: fixed;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.85);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        body::before {
+            width: 400px;
+            height: 400px;
+            top: -180px;
+            right: -100px;
+            box-shadow: 0 10px 80px rgba(75, 120, 200, 0.08);
+        }
+
+        body::after {
+            width: 300px;
+            height: 300px;
+            bottom: -130px;
+            left: -100px;
+            box-shadow: 0 10px 80px rgba(75, 120, 200, 0.08);
+        }
+
+        /* Estilos generales */
+        button {
+            transition: all 0.25s ease !important;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+        }
+
+        input, select, textarea {
+            border-radius: 10px !important;
+            border: 1px solid #dce3ef !important;
+            padding: 10px 13px !important;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            border-color: #3975d7 !important;
+            box-shadow: 0 0 0 3px rgba(57, 117, 215, 0.12) !important;
+        }
+
+        /* Tarjetas */
+        .card {
+            border: none;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(40, 65, 110, 0.07);
+        }
+
+        /* Tablas */
+        .table {
+            vertical-align: middle;
+        }
+
+        .table thead th {
+            background: #edf3ff;
+            color: #31558e;
+            font-weight: 600;
+            padding: 14px;
+            border: none;
+        }
+
+        .table tbody td {
+            padding: 13px;
+            border-color: #edf0f5;
+        }
+
+        /* Enlaces */
+        a {
+            text-decoration: none;
+        }
+
+        /* Scroll */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #c4d2e9;
+            border-radius: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
