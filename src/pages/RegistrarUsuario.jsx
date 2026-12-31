@@ -35,9 +35,8 @@
 
             console.log(response.data);
 
+            navigate('/usuarios');
             alert('Usuario registrado correctamente');
-
-            navigate('/');
 
         } catch (error) {
 
@@ -84,6 +83,7 @@
                                         name="identificacion"
                                         value={usuario.identificacion}
                                         onChange={handleChange}
+                                        maxLength={10}
                                         required
                                     />
                                 </div>
@@ -144,6 +144,7 @@
                                         name="celular"
                                         value={usuario.celular}
                                         onChange={handleChange}
+                                        maxLength={10}
                                         required
                                     />
                                 </div>
@@ -155,7 +156,9 @@
                                         className="form-control"
                                         name="telefono"
                                         value={usuario.telefono}
+                                        maxLength={10}
                                         onChange={handleChange}
+
                                     />
                                 </div>
 

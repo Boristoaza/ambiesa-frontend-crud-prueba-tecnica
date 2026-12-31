@@ -1,7 +1,7 @@
 
 import { useState, useEffect } from 'react';
 import api from '../services/api';
-import Navbar from "../componentes/Navbar";
+import Navbar from "../componentes/layout/Navbar";
 
 import TablaUsuarios from "../componentes/tablas/TablaUsuarios";
 import EditarUsuario from "./EditarUsuario";
@@ -41,7 +41,7 @@ function Usuarios() {
     return (
         <div>
 
-            <Navbar />
+            {/* <Navbar /> */}
 
             {idEditar === null ? (
 
